@@ -159,7 +159,7 @@ else fetched.
 
 It lands as a project with eight workflows rather than a loose canvas.
 
-### Deaths per 1,000 people, by sub-district
+### How many died per 1,000 people in each sub-district?
 
 Table VIII's counts over Table VIII's 1851 population — the thing Table IX cannot give you, whose
 denominator is houses, and deaths per house is not a mortality rate. A `table_input`, a `rate`
@@ -179,7 +179,7 @@ the two are three years apart. No rate is reported below a denominator of 1,000 
 St. Olave (6.61), St. James Bermondsey (6.51) and St. Saviour (6.34) lead; Brixton (0.62), Putney
 (0.19) and Dulwich (0.00) trail. The top four are Southwark and Vauxhall's alone.
 
-### The ground: an extent, its sub-districts and the river
+### Where are the sub-districts and the river?
 
 **A study area is a frame, and a layer is many attributed features.** This workflow was built the
 other way round — the 32 sub-districts *were* the study area — and that made the frame carry 33
@@ -238,7 +238,7 @@ placement puts it.
 
 The outline is the plate's extent as published, from `geo/map2.jgw`, so a placement can be set
 against it. Needs Fieldwork 0.112.0 or later, which can offer an image from an example's repository.
-### Cholera in 1849 compared with 1854
+### How did cholera in 1854 compare with 1849?
 
 Table XII, both years, by sub-district — the before and after across Lambeth moving its intake
 upstream in 1852.
@@ -248,7 +248,7 @@ repository holds one population, the 1851 census. Using it for 1849 deaths would
 two years out and call the result a rate, which is exactly what the rate widget exists to refuse.
 Snow compared the counts here; so does this.
 
-### Deaths per 1,000 people, mapped
+### Where were deaths per 1,000 people highest?
 
 The first workflow's rates, put onto the second workflow's boundaries and shaded: the choropleth
 this repository argued for in prose until 2026-10-25, when Fieldwork gained a widget that can join
@@ -271,7 +271,7 @@ Dulwich sits in the lowest class at 0.00 and Putney at 0.19. Neither is a quiet 
 because cholera spared it; both are small, and a rate over a small denominator is unstable. The
 figure does not say that, and a reader should.
 
-### Deaths per house, by water company
+### How many died per house supplied by each water company?
 
 Table IX, which is the comparison Snow's argument actually rests on: houses supplied by the
 Southwark and Vauxhall Company against houses supplied by the Lambeth Company, in the same
@@ -389,7 +389,7 @@ One assumption to meet before an audience does: a Poisson interval treats the ev
 independent, and cholera is transmitted. Deaths that cluster are over-dispersed, so this interval
 is narrower than the data warrants.
 
-### Died or survived, by water supply
+### Were deaths more common with one water supply than the other?
 
 The contingency table an epidemiologist reads before anything else — categories across the top
 and down the left, totals as a fourth column and a fourth row, **N = 486,936** in the corner.
@@ -462,7 +462,7 @@ Checked against statsmodels to 1e-9, every estimate and every bound, in validati
 a `study_design` node declaring it **ecological**, period 1854, unit of analysis the
 **sub-district** — because Tables VIII and XII attach a company to a sub-district and not to a
 person, so every measure above is a group-level quantity and a relation between group-level
-measures need not hold between individuals. `Deaths per house, by water company` declares a
+measures need not hold between individuals. `How many died per house supplied by each water company?` declares a
 **cohort** on **houses** over the same period, because Table IX knows the company per house. One
 study, two designs, and the application now states which is which on the result itself.
 
@@ -478,7 +478,7 @@ above adjusts for anything.
 
 **The tests are not built.** No chi-square, Mantel-Haenszel, Yates, Fisher exact or mid-P.
 
-### The river as it runs: the Thames, the sub-districts and the intakes
+### Where did each water company draw from the Thames?
 
 The second workflow's map stops the Thames at the edge of the sub-districts, which is where the
 study extent stops. The river does not. This workflow reads it again on a box wide enough to hold
