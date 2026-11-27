@@ -1,6 +1,6 @@
 # Snow's South London water supply study, 1854
 
-A worked-example repository for [Fieldwork](https://github.com/digital-twin-ph/fieldwork).
+A worked-example repository for [Fieldwork](https://github.com/fieldwork-app/fieldwork).
 It carries the figures from John Snow's comparison of two water companies, transcribed from
 the 1855 publication, with their provenance and their limits.
 
@@ -377,7 +377,7 @@ this a natural experiment, and until now it had no spatial representation at all
 *What still cannot be drawn:* the tidal reach itself. A waterway is a polygon — OpenStreetMap
 carries the Thames as water polygons — so this needs the same thing the water-supply zones need: a
 polygon layer read from a file, as a layer rather than as the study frame. No widget reads one; see
-[experiment 145](https://github.com/digital-twin-ph/fieldwork/blob/main/docs/experiments/145-polygons-as-a-source.md).
+[experiment 145](https://github.com/fieldwork-app/fieldwork/blob/main/docs/experiments/145-polygons-as-a-source.md).
 
 **Per house, and that matters.** A house can have more than one death, so this is a rate and not
 a risk: there is no "house without a death" to count, and the interval is Poisson rather than
