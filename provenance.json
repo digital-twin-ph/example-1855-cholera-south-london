@@ -30,6 +30,29 @@
       }
     ]
   },
+  "plateScan": {
+    "files": [
+      "geo/map2-ucla.jpg",
+      "geo/map2-ucla.jgw"
+    ],
+    "what": "Snow’s Map 2 at full resolution, the plate every workflow in fieldwork-project.json.gz draws.",
+    "credit": "UCLA Department of Epidemiology, John Snow website (R. R. Frerichs)",
+    "publisher": "UCLA Department of Epidemiology, Fielding School of Public Health. John Snow website by Ralph R. Frerichs, 1999–2000, upgraded 2025.",
+    "page": "https://epi-snow.ph.ucla.edu/Stream3_GrandExperiment_a.html",
+    "url": "https://epi-snow.ph.ucla.edu/graphics/snowmap2_HR.pdf",
+    "retrieved": "2026-11-28",
+    "terms": "no terms stated",
+    "termsNote": "No terms of use are stated on the site, and the scan’s own source is not stated. The plate is from 1855 and is in the public domain. Credited to UCLA by the practitioner’s decision.",
+    "sha256": "644ad3a52b52c8427000db906662293c917af632731ed262da261c47fd11685b",
+    "bytes": 46067475,
+    "pixels": {
+      "width": 12828,
+      "height": 10097
+    },
+    "dpi": 600,
+    "extracted": "The PDF holds one embedded JPEG. It was taken out unchanged with `pdfimages -j` and is not recompressed.",
+    "placed": "The same plate and framing as geo/map2-large.jpg: 2.5656 times larger in x and 2.5666 in y, no offset, checked by eye at the four control points in geo/map2-georeference.json. geo/map2-ucla.jgw is geo/map2-large.jgw scaled to it, with the same bounds."
+  },
   "dates": {
     "numeratorPeriod": "1854-07-08/1854-08-26 for Table IX, the first seven weeks of the epidemic; 1854-07-08/1854-08-05 for the four-week figures. Snow states the periods as weeks of the epidemic rather than as calendar dates, and the dates given here are the conventional reading of them, not his words.",
     "denominatorVintage": "1853-01-01/1853-12-31. The house counts are a return made to Parliament covering that year.",
@@ -44,8 +67,8 @@
     },
     {
       "path": "NOTICE.txt",
-      "sha256": "cabfd463e5a70d30e8cbbdc5de40fa52ffffacabdec9fd450d5dfca28662ffd8",
-      "bytes": 4120
+      "sha256": "dc144a58708e33dd84b31a008f77ad9718547158b0fc6c70e209d032c4d97c28",
+      "bytes": 13334
     },
     {
       "path": "data/first-four-weeks.csv",
@@ -69,13 +92,13 @@
     },
     {
       "path": "fieldwork-project.json.gz",
-      "sha256": "2a70ca7ddfc7c3153da440b891e8741339be59187cf8680d4a3df77c29f76723",
-      "bytes": 32622
+      "sha256": "d0a46d0bbb78b1c97679963eac9899bb93103b363763391d9b10bc783edfb5f4",
+      "bytes": 487162
     },
     {
       "path": "geo/map2-georeference.json",
-      "sha256": "075e43b53993409903df6bc4035be26a18e2de4c8b3fce3b3b66f9bc2b6163b7",
-      "bytes": 5432
+      "sha256": "10139e82adae6c7fd1e9e25427c6742ec298c34ff49e1c90a08795dc310d32bf",
+      "bytes": 6829
     },
     {
       "path": "geo/map2-large.jgw",
@@ -86,6 +109,16 @@
       "path": "geo/map2-large.jpg",
       "sha256": "c5dd7255ddab6cebd960f13f9658a2dba6f7cb8397b3d03963c369d2886b985b",
       "bytes": 5341773
+    },
+    {
+      "path": "geo/map2-ucla.jgw",
+      "sha256": "5cca262a7bc306457e221779e790e965ffb782bcc8a1f151b9332313e422a37e",
+      "bytes": 73
+    },
+    {
+      "path": "geo/map2-ucla.jpg",
+      "sha256": "644ad3a52b52c8427000db906662293c917af632731ed262da261c47fd11685b",
+      "bytes": 46067475
     },
     {
       "path": "geo/map2-water-supply-zones.geojson",

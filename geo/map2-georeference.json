@@ -16,7 +16,14 @@
       "width": 1002,
       "height": 788
     },
-    "note": "The small image is a pure downscale of the same plate (aspect 1.2716 against 1.2710), so both share these bounds."
+    "note": "The small image is a pure downscale of the same plate (aspect 1.2716 against 1.2710), so both share these bounds.",
+    "sourceUcla": "https://epi-snow.ph.ucla.edu/graphics/snowmap2_HR.pdf",
+    "sha256_ucla": "644ad3a52b52c8427000db906662293c917af632731ed262da261c47fd11685b",
+    "pixels_ucla": {
+      "width": 12828,
+      "height": 10097
+    },
+    "noteUcla": "geo/map2-ucla.jpg, added 2026-11-28, is the same plate in the same framing at 600 dpi: 2.5656 times the large image in x and 2.5666 in y, with no offset. Checked by eye at the four control points below, which fall within a couple of pixels of the large image's positions scaled. So it shares these bounds too, and its model is the one below scaled."
   },
   "model": {
     "kind": "north-up affine, no rotation, independent linear scales in longitude and latitude",
@@ -30,6 +37,19 @@
       "y": 3.162
     },
     "aspect": 1.0009
+  },
+  "model_ucla": {
+    "image": "geo/map2-ucla.jpg",
+    "how": "The model above, for the 5000 x 3934 image, multiplied by 12828/5000 in x and 10097/3934 in y. Not refitted. The control points' pixel positions above are on the 5000-pixel image; on this one they are the same positions scaled the same way.",
+    "x_px_per_degree_lon": 56218.97,
+    "x_intercept": 13441.69,
+    "y_px_per_degree_lat": -90199.27,
+    "y_intercept": 4646896.6,
+    "metres_per_pixel": {
+      "x": 1.234,
+      "y": 1.232
+    },
+    "worldFile": "geo/map2-ucla.jgw"
   },
   "bounds_wgs84": {
     "north": 51.51819,
@@ -133,6 +153,7 @@
   ],
   "attribution": {
     "controlPointCoordinates": "Obtained from OpenStreetMap via the Nominatim geocoder, (c) OpenStreetMap contributors, ODbL. Four point coordinates are not a substantial extract of that database, so no share-alike obligation is asserted here; the attribution is recorded because the figures came from somewhere and a reader should know where.",
-    "plate": "John Snow, On the Mode of Communication of Cholera, 2nd ed., London: John Churchill, 1855, Map 2. Public domain. Scan via Project Gutenberg ebook 72894, from Google Books."
+    "plate": "John Snow, On the Mode of Communication of Cholera, 2nd ed., London: John Churchill, 1855, Map 2. Public domain. Scan via Project Gutenberg ebook 72894, from Google Books.",
+    "plateUcla": "geo/map2-ucla.jpg: UCLA Department of Epidemiology, John Snow website (R. R. Frerichs), https://epi-snow.ph.ucla.edu/Stream3_GrandExperiment_a.html. No terms of use are stated there, and the scan's own source is not stated."
   }
 }

@@ -200,14 +200,14 @@ would not hold units that touch, which is what administrative units tiling their
 
 ### Snow's Map 2, 1855, as published
 
-The plate on its own: a `map_image_input` carrying the 1,002 × 788 scan from Project Gutenberg's
-edition, a `study_area` that is the plate's own georeferenced extent, and a `map_output` drawing
+The plate on its own: a `map_image_input` carrying the 12,828 × 10,097 scan from UCLA's John Snow
+website (`geo/map2-ucla.jpg`), a `study_area` that is the plate's own georeferenced extent, and a `map_output` drawing
 the one under the other. Nothing is computed here and nothing is joined. It exists so the plate
 can be read as a figure in its own right rather than only as the ground under the choropleth,
 and so a write-up can place it where a reader meets the argument — the washes are what Snow's
 design looks like before any number is quoted.
 
-The extent is read off `geo/map2.jgw` and the image's pixel dimensions, −0.2391, 51.4063 to
+The extent is read off `geo/map2-ucla.jgw` and the image's pixel dimensions, −0.2391, 51.4063 to
 −0.0109, 51.5182. It is a frame for drawing the plate whole, not a published boundary, and
 nothing is attributed to it. The placement is the one in `geo/map2-georeference.json`, with that
 file's control points and both digests; it is **not** independently checked here, and an
@@ -217,26 +217,32 @@ The blue and the red washes are the two companies' supply territories and the pu
 where both companies' pipes are intermingled, which is the whole of Snow's design. The drawing
 says none of that — the figure's subtitle does, and a reader needs it.
 
-**A plate is ink, not measurement.** At 1,002 × 788 over this extent one pixel is about 15.8 m on
-the ground: legible as ground, and not a basis for reading a street. Fieldwork enforces the
+**A plate is ink, not measurement.** At 12,828 × 10,097 over this extent one pixel is about 1.2 m
+on the ground: the plate's print can be read when zoomed in, and it is still not a basis for
+measuring a street. Fieldwork enforces the
 distinction by port type rather than by advice — a plate connects to a map's `ground` and cannot
 be connected to anything that samples or clips a raster.
 
-The plate is carried once. Both this workflow and the choropleth reference the same image by
-digest, so importing the project writes one copy of it rather than two.
+The plate is not carried in `fieldwork-project.json.gz`. Both this workflow and the choropleth
+name `geo/map2-ucla.jpg` by its digest; Fieldwork fetches it from this repository at the commit it
+pins, checks the digest, and keeps one copy on the device. The file is 46,067,475 bytes, so the
+first run of either workflow waits for it.
+
+Until 2026-11-28 both workflows carried Project Gutenberg's 1,002 × 788 plate (`geo/map2.jpg`)
+inside the bundle. It was blurry when zoomed in and its print could not be read.
 
 
 ### Snow's Map 2, placed by hand
 
-The same plate, placed by the learner. Configure… offers `geo/map2.jpg`, fetched from this
+The same plate, placed by the learner. Configure… offers `geo/map2-ucla.jpg`, fetched from this
 repository at the commit Fieldwork pins and checked against its digest, only when asked for. The
 plate is placed north-up by matching four features on the plate and today's map, the four in
 `geo/map2-georeference.json`: Kennington Oval, Battersea Park, Crystal Palace grounds and Nunhead
-Cemetery. Each is a cue with a ring around it, 12 pixels on the plate and 200 m on the map; these
+Cemetery. Each is a cue with a ring around it, 154 pixels on the plate and 200 m on the map; these
 are areas, not street corners, and the recorded Oval point is 144 m from where the published
 placement puts it.
 
-The outline is the plate's extent as published, from `geo/map2.jgw`, so a placement can be set
+The outline is the plate's extent as published, from `geo/map2-ucla.jgw`, so a placement can be set
 against it. Needs Fieldwork 0.112.0 or later, which can offer an image from an example's repository.
 ### How did cholera in 1854 compare with 1849?
 
@@ -614,6 +620,14 @@ because the reason one was rejected is part of the evidence.
 - **Project Gutenberg 72894, images edition**, `images/i_map2_large.jpg`, 5000 × 3934,
   sha256 `c5dd7255ddab6cebd960f13f9658a2dba6f7cb8397b3d03963c369d2886b985b`.
   *Used for:* the georeference in `geo/` and the supply zones traced from the colour washes.
+- **UCLA Department of Epidemiology, Fielding School of Public Health, John Snow website**
+  (R. R. Frerichs, 1999–2000, upgraded 2025), `graphics/snowmap2_HR.pdf`, linked from
+  `https://epi-snow.ph.ucla.edu/Stream3_GrandExperiment_a.html`, read 2026-11-28. The PDF's one
+  JPEG, extracted unchanged: 12,828 × 10,097 at 600 dpi,
+  sha256 `644ad3a52b52c8427000db906662293c917af632731ed262da261c47fd11685b`. No terms of use are
+  stated and the scan's own source is not stated.
+  *Used for:* `geo/map2-ucla.jpg`, the plate every workflow draws. Same plate and framing as the
+  Gutenberg large image, so it shares the georeference, scaled.
 - **Wellcome Collection L0063432**, the same plate at 6004 × 4896, CC-BY 4.0, via Wikimedia
   Commons. *Examined and not used for the tracing:* it is the higher-resolution scan, but its
   colours are closer to the aged paper and separate less cleanly than Gutenberg's, which appear to

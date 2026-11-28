@@ -55,6 +55,24 @@ plate were silently truncated -- 972 kB and then 495 kB of a 5,341,773-byte file
 and an image tool read the truncated file as a perfectly good 5000 x 3934 JPEG. Only
 the recorded digest said otherwise.
 
+geo/map2-ucla.jpg is the same plate at full resolution, and it is the one Fieldwork's
+workflows draw.
+
+Source:   UCLA Department of Epidemiology, Fielding School of Public Health, John Snow
+          website (R. R. Frerichs, 1999-2000, upgraded 2025).
+          https://epi-snow.ph.ucla.edu/Stream3_GrandExperiment_a.html
+          https://epi-snow.ph.ucla.edu/graphics/snowmap2_HR.pdf
+Read:     2026-11-28.
+Terms:    None are stated on the site, and the scan's own source is not stated. The plate is
+          from 1855 and is in the public domain. Credit: UCLA Department of Epidemiology,
+          John Snow website (R. R. Frerichs).
+Extracted: the PDF holds one JPEG, taken out unchanged with `pdfimages -j`. Not
+          recompressed. 12828 x 10097 pixels, 600 dpi, 46,067,475 bytes,
+          sha256 644ad3a52b52c8427000db906662293c917af632731ed262da261c47fd11685b.
+Placed:   the same plate and framing as map2-large.jpg, 2.5656 times larger in x and
+          2.5666 in y, with no offset; checked by eye at the four control points.
+          geo/map2-ucla.jgw is map2-large.jgw scaled to it, with the same bounds.
+
 geo/map2-water-supply-zones.geojson is the colour wash traced from that plate, as
 three polygons: the Southwark and Vauxhall territory in blue, the Lambeth territory in
 red, and in purple the area where both companies' pipes are intermingled. The wash is
