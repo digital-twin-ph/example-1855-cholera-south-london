@@ -51,7 +51,7 @@
     },
     "dpi": 600,
     "extracted": "The PDF holds one embedded JPEG. It was taken out unchanged with `pdfimages -j` and is not recompressed.",
-    "placed": "The same plate and framing as geo/map2-large.jpg: 2.5656 times larger in x and 2.5666 in y, no offset, checked by eye at the four control points in geo/map2-georeference.json. geo/map2-ucla.jgw is geo/map2-large.jgw scaled to it, with the same bounds."
+    "placed": "The same plate and framing as Project Gutenberg's 5000 x 3934 scan (i_map2_large.jpg, stored here as geo/map2-large.jpg until 2026-11-28): 2.5656 times larger in x and 2.5666 in y, no offset, checked by eye at the four control points in geo/map2-georeference.json. geo/map2-ucla.jgw is geo/map2-large.jgw scaled to it, with the same bounds."
   },
   "dates": {
     "numeratorPeriod": "1854-07-08/1854-08-26 for Table IX, the first seven weeks of the epidemic; 1854-07-08/1854-08-05 for the four-week figures. Snow states the periods as weeks of the epidemic rather than as calendar dates, and the dates given here are the conventional reading of them, not his words.",
@@ -106,11 +106,6 @@
       "bytes": 67
     },
     {
-      "path": "geo/map2-large.jpg",
-      "sha256": "c5dd7255ddab6cebd960f13f9658a2dba6f7cb8397b3d03963c369d2886b985b",
-      "bytes": 5341773
-    },
-    {
       "path": "geo/map2-ucla.jgw",
       "sha256": "5cca262a7bc306457e221779e790e965ffb782bcc8a1f151b9332313e422a37e",
       "bytes": 73
@@ -129,11 +124,6 @@
       "path": "geo/map2.jgw",
       "sha256": "69307bf602ccc6821e7a0c126b05bd4892a435c743f3ad20b47e1ce4fc855c94",
       "bytes": 67
-    },
-    {
-      "path": "geo/map2.jpg",
-      "sha256": "a3131c5fc9ad7605ae1c9b79d58ad3f54baab1cda26bfa176b9a2cfa2cc297f0",
-      "bytes": 260535
     }
   ],
   "limits": [

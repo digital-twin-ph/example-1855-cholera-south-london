@@ -229,7 +229,9 @@ pins, checks the digest, and keeps one copy on the device. The file is 46,067,47
 first run of either workflow waits for it.
 
 Until 2026-11-28 both workflows carried Project Gutenberg's 1,002 × 788 plate (`geo/map2.jpg`)
-inside the bundle. It was blurry when zoomed in and its print could not be read.
+inside the bundle. It was blurry when zoomed in and its print could not be read. Both Gutenberg
+images, that one and the 5000 × 3934 scan, were removed from this repository the same day; they
+remain at Project Gutenberg.
 
 
 ### Snow's Map 2, placed by hand

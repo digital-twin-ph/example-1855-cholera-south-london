@@ -34,28 +34,11 @@ any analysis built on them.
 THE PLATE ITSELF
 ================
 
-geo/map2.jpg and geo/map2-large.jpg are Snow's Map 2, the plate this study is argued
-from: the boundaries of the Registrar-General's districts south of the Thames, with
-the water supply of those districts shown as a colour wash.
+Snow's Map 2 is the plate this study is argued from: the boundaries of the
+Registrar-General's districts south of the Thames, with the water supply of those
+districts shown as a colour wash.
 
-Source:   Project Gutenberg eBook #72894
-          https://www.gutenberg.org/cache/epub/72894/images/i_map2.jpg
-          https://www.gutenberg.org/cache/epub/72894/images/i_map2_large.jpg
-Licence:  None applies. The plate is from 1855 and is in the public domain; Project
-          Gutenberg asserts no rights over a scan of a public-domain work.
-Sizes:    1002 x 788 and 5000 x 3934. Both are the same plate, so both share the
-          georeference in geo/map2-georeference.json; map2.jgw places the small one
-          and map2-large.jgw the large.
-
-Stored here on 2026-10-27, having been georeferenced on 2026-10-24 with only its URL
-and digests recorded. Both files match those digests exactly.
-
-Worth recording because it nearly went wrong: two successive downloads of the large
-plate were silently truncated -- 972 kB and then 495 kB of a 5,341,773-byte file --
-and an image tool read the truncated file as a perfectly good 5000 x 3934 JPEG. Only
-the recorded digest said otherwise.
-
-geo/map2-ucla.jpg is the same plate at full resolution, and it is the one Fieldwork's
+geo/map2-ucla.jpg is the plate at full resolution, and it is the one Fieldwork's
 workflows draw.
 
 Source:   UCLA Department of Epidemiology, Fielding School of Public Health, John Snow
@@ -69,9 +52,36 @@ Terms:    None are stated on the site, and the scan's own source is not stated. 
 Extracted: the PDF holds one JPEG, taken out unchanged with `pdfimages -j`. Not
           recompressed. 12828 x 10097 pixels, 600 dpi, 46,067,475 bytes,
           sha256 644ad3a52b52c8427000db906662293c917af632731ed262da261c47fd11685b.
-Placed:   the same plate and framing as map2-large.jpg, 2.5656 times larger in x and
+Placed:   the same plate and framing as Gutenberg's large scan, 2.5656 times larger in x and
           2.5666 in y, with no offset; checked by eye at the four control points.
           geo/map2-ucla.jgw is map2-large.jgw scaled to it, with the same bounds.
+
+EARLIER SCANS. Project Gutenberg's two scans of the plate were kept here as geo/map2.jpg and
+geo/map2-large.jpg from 2026-10-27 to 2026-11-28, and removed when no workflow drew
+them any longer. They remain at their source. The georeference and the supply zones
+were made on them, and their world files are kept.
+
+Source:   Project Gutenberg eBook #72894
+          https://www.gutenberg.org/cache/epub/72894/images/i_map2.jpg
+          https://www.gutenberg.org/cache/epub/72894/images/i_map2_large.jpg
+Licence:  None applies. The plate is from 1855 and is in the public domain; Project
+          Gutenberg asserts no rights over a scan of a public-domain work.
+Sizes:    1002 x 788 and 5000 x 3934. Both are the same plate, so both share the
+          georeference in geo/map2-georeference.json; map2.jgw places the small one
+          and map2-large.jgw the large.
+
+Digests:  i_map2.jpg 260,535 bytes,
+          sha256 a3131c5fc9ad7605ae1c9b79d58ad3f54baab1cda26bfa176b9a2cfa2cc297f0;
+          i_map2_large.jpg 5,341,773 bytes,
+          sha256 c5dd7255ddab6cebd960f13f9658a2dba6f7cb8397b3d03963c369d2886b985b.
+
+Stored here on 2026-10-27, having been georeferenced on 2026-10-24 with only its URL
+and digests recorded. Both files matched those digests exactly.
+
+Worth recording because it nearly went wrong: two successive downloads of the large
+plate were silently truncated -- 972 kB and then 495 kB of a 5,341,773-byte file --
+and an image tool read the truncated file as a perfectly good 5000 x 3934 JPEG. Only
+the recorded digest said otherwise.
 
 geo/map2-water-supply-zones.geojson is the colour wash traced from that plate, as
 three polygons: the Southwark and Vauxhall territory in blue, the Lambeth territory in

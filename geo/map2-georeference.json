@@ -16,6 +16,7 @@
       "width": 1002,
       "height": 788
     },
+    "plateDrawn": "geo/map2-ucla.jpg, UCLA's scan; the source, digests and pixels with _ucla below. The other source and digests are Project Gutenberg's scans the model was fitted on, no longer in this repository.",
     "note": "The small image is a pure downscale of the same plate (aspect 1.2716 against 1.2710), so both share these bounds.",
     "sourceUcla": "https://epi-snow.ph.ucla.edu/graphics/snowmap2_HR.pdf",
     "sha256_ucla": "644ad3a52b52c8427000db906662293c917af632731ed262da261c47fd11685b",
@@ -153,7 +154,7 @@
   ],
   "attribution": {
     "controlPointCoordinates": "Obtained from OpenStreetMap via the Nominatim geocoder, (c) OpenStreetMap contributors, ODbL. Four point coordinates are not a substantial extract of that database, so no share-alike obligation is asserted here; the attribution is recorded because the figures came from somewhere and a reader should know where.",
-    "plate": "John Snow, On the Mode of Communication of Cholera, 2nd ed., London: John Churchill, 1855, Map 2. Public domain. Scan via Project Gutenberg ebook 72894, from Google Books.",
-    "plateUcla": "geo/map2-ucla.jpg: UCLA Department of Epidemiology, John Snow website (R. R. Frerichs), https://epi-snow.ph.ucla.edu/Stream3_GrandExperiment_a.html. No terms of use are stated there, and the scan's own source is not stated."
+    "plate": "John Snow, On the Mode of Communication of Cholera, 2nd ed., London: John Churchill, 1855, Map 2. Public domain. Scan (geo/map2-ucla.jpg): UCLA Department of Epidemiology, John Snow website (R. R. Frerichs), https://epi-snow.ph.ucla.edu/Stream3_GrandExperiment_a.html. No terms of use are stated there, and the scan's own source is not stated.",
+    "fittedOn": "The model was fitted on 2026-10-24 on Project Gutenberg's scans of the same plate (ebook 72894, from Google Books), kept in this repository until 2026-11-28 and still at the URLs and digests under image. The UCLA scan uses that model, scaled."
   }
 }
